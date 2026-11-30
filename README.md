@@ -1,10 +1,11 @@
 ## Hi, I'm Lorenzo Fiorentini 👋
 
-**PhD student in Information Engineering** at Università Politecnica delle Marche (Ancona, Italy), specialized in **machine learning and computer vision**.
+**PhD student in Information Engineering** at Università Politecnica delle Marche (Ancona, Italy), specialized in **machine learning and computer vision**. At the same time, I'm pursuing a **Bachelor's Degree in Mechanical Engineering** at the same university.
 
 I build software that takes a problem all the way from the algorithm to a finished application that anyone can use. I develop tools for university research and adapt the same solutions for companies: visual quality control, process automation, data analysis and custom tools for non-technical users.
 
 - 🧠 5+ years of programming and machine learning, 3 years of software development
+- ⚙️ B.Sc. in Mechanical Engineering in progress (2026–present), alongside the PhD
 - 🔬 Background in Molecular and Applied Biology (M.Sc., 110/110 cum laude), so I'm at home in interdisciplinary scientific projects
 - 🌍 Italian (native), English (fluent), Russian (fluent)
 - 💼 Open to freelance and remote collaborations
