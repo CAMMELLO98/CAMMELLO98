@@ -1,44 +1,17 @@
-## Hi, I'm Lorenzo Fiorentini 👋
+### Hi, I'm Lorenzo
 
-**PhD student in Information Engineering** at Università Politecnica delle Marche (Ancona, Italy), specialized in **machine learning and computer vision**. At the same time, I'm pursuing a **Bachelor's Degree in Mechanical Engineering** at the same university.
+I'm a PhD student in Information Engineering at Università Politecnica delle Marche, in Ancona (Italy).
+I started out in biology (bachelor's and master's), then slowly moved to programming and machine learning, and now that's most of what I do. Since 2026 I'm also doing a bachelor's in Mechanical Engineering alongside the PhD.
 
-I build software that takes a problem all the way from the algorithm to a finished application that anyone can use. I develop tools for university research and adapt the same solutions for companies: visual quality control, process automation, data analysis and custom tools for non-technical users.
+Most of my work is image analysis for a liquid crystals lab: I write Python code that takes microscope images and videos and turns them into numbers. When a script starts being used by other people in the lab, I try to turn it into a proper application with an interface, so nobody has to open the code to use it.
 
-- 🧠 5+ years of programming and machine learning, 3 years of software development
-- ⚙️ B.Sc. in Mechanical Engineering in progress (2026–present), alongside the PhD
-- 🔬 Background in Molecular and Applied Biology (M.Sc., 110/110 cum laude), so I'm at home in interdisciplinary scientific projects
-- 🌍 Italian (native), English (fluent), Russian (fluent)
-- 💼 Open to freelance and remote collaborations
+**What's here**
 
----
+- [**StellaLC**](https://github.com/CAMMELLO98/StellaLC): a desktop app that finds liquid-crystal droplets in polarized microscope images and classifies them with machine learning. It started as a small script because I was tired of counting droplets by hand, and it grew into a full app with training, statistics, PDF reports and a Windows installer.
 
-### ⭐ Featured project
+**Tools I use most**
 
-#### [StellaLC](https://github.com/CAMMELLO98/StellaLC): machine learning for microscopy image analysis
+Python (NumPy, pandas, scikit-learn, OpenCV, scikit-image), PySide6/PyQt for GUIs, some TensorFlow, SQL and Linux.
+During my master's I also did molecular dynamics and docking (GROMACS, AutoDock).
 
-A desktop application, developed end to end for a university research laboratory, that **detects, classifies and counts liquid-crystal droplets** in polarized-light microscope images, replacing manual counting.
-
-- Automatic object detection (multi-scale LoG) with scale-bar and halo removal
-- Hand-crafted, rotation-invariant features + an **Extra Trees / logistic regression ensemble**, validated on unseen images (~97–98% accuracy on the main classes)
-- Interactive labelling, statistics, charts, PDF reports, interface in 3 languages, standalone Windows installer
-
-`Python` `PySide6` `scikit-learn` `OpenCV` `scikit-image` `PyInstaller`
-
----
-
-### 🛠️ Skills
-
-| Area | Tools |
-|---|---|
-| **Machine learning & computer vision** | scikit-learn, TensorFlow, OpenCV: classification, object detection, model validation |
-| **Software & GUI development** | Python, PySide6 / PyQt, Tkinter, PyInstaller: desktop apps for end users |
-| **Image & video processing** | OpenCV, scikit-image, MoviePy, FFmpeg |
-| **Data analysis** | pandas, NumPy, Matplotlib, seaborn |
-| **Databases & automation** | SQL (MySQL), web scraping (BeautifulSoup, Selenium, Requests) |
-| **Scientific computing** | Linux (Ubuntu), molecular dynamics and docking (GROMACS, AutoDock), Biopython |
-
----
-
-### 📫 Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lorenzo%20Fiorentini-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lorenzo-fiorentini-b222a933b)
+I speak Italian, English and Russian. I'm open to freelance work and remote collaborations: you can reach me on [LinkedIn](https://www.linkedin.com/in/lorenzo-fiorentini-b222a933b).
