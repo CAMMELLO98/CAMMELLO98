@@ -7,7 +7,7 @@ Most of my work is image analysis for a liquid crystals lab: I write Python code
 
 **What's here**
 
-- [**StellaLC**](https://github.com/CAMMELLO98/StellaLC): a desktop app that finds liquid-crystal droplets in polarized microscope images and classifies them with machine learning. It started as a small script because I was tired of counting droplets by hand, and it grew into a full app with training, statistics, PDF reports and a Windows installer.
+- [**StellaLC**](https://github.com/CAMMELLO98/StellaLC): a desktop app that finds liquid-crystal droplets in polarized microscope images and classifies them with machine learning. It started as a small script because I was tired of counting droplets by hand, and it grew into a full app with training, statistics, PDF reports and a Windows installer. In the latest version I added a small neural network (PyTorch) next to the classic classifier, to compare the two on exactly the same images.
 - [**LC Optics Studio**](https://github.com/CAMMELLO98/LCOpticsStudio): a simulator of what liquid crystals look like under the polarizing microscope. You pick the material, the temperature and the cell thickness (or the droplet configuration), and it computes the birefringence, the interference colours and the image you would see. I wrote it to check quickly what to expect in the lab; the optics is done with Jones calculus in NumPy and tested against the known exact formulas.
 
 **Tools I use most**
