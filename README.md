@@ -16,4 +16,4 @@ Most of my work is image analysis for a liquid crystals lab: I write Python code
 Python (NumPy, pandas, scikit-learn, OpenCV, scikit-image, PyTorch), PySide6/PyQt for GUIs, Java for Android, some TensorFlow, SQL and Linux.
 During my master's I also did molecular dynamics and docking (GROMACS, AutoDock).
 
-I speak Italian, English and Russian. I'm open to freelance work and remote collaborations: you can reach me on [LinkedIn](https://www.linkedin.com/in/lorenzo-fiorentini-b222a933b).
+I speak Italian, English and Russian. I'm open to freelance work and remote collaborations: you can write to me at [fiorentini.lorenzo1998@gmail.com](mailto:fiorentini.lorenzo1998@gmail.com) or reach me on [LinkedIn](https://www.linkedin.com/in/lorenzo-fiorentini-b222a933b).
